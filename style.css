@@ -1,0 +1,734 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Default Light Theme */
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 50px;
+  background-color: #f8f8f8;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff2e2e;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #222;
+}
+
+.nav-links li a:hover {
+  color: #ff2e2e;
+}
+
+/* Action Buttons */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.order-btn {
+  padding: 7px 16px;
+  background: #ff2e2e;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.theme-btn {
+  padding: 7px 12px;
+  background: #eee;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Mobile Menu Icon */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Demo Section */
+.demo {
+  padding: 150px 20px;
+  text-align: center;
+}
+
+/* ---------------- DARK MODE ---------------- */
+body.dark {
+  background-color: #222;
+  color: #fff;
+}
+
+body.dark .navbar {
+  background-color: #111;
+  box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark .nav-links li a {
+  color: #fff;
+}
+
+body.dark .nav-links li a:hover {
+  color: #ff2e2e;
+}
+
+body.dark .theme-btn {
+  background: #333;
+  color: #fff;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Default Light Mode */
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1601924582975-7d5a4a2b1b29") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* Dark Overlay for Better Text Visibility */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+/* Hero Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+/* Order Now Button */
+.order-btn {
+  padding: 12px 25px;
+  background: #ff2e2e;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background: #d92020;
+}
+
+/* Theme Toggle Button */
+.theme-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 14px;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+  z-index: 3;
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark {
+  background-color: #121212;
+  color: #fff;
+}
+
+body.dark .hero {
+  background: url("https://images.unsplash.com/photo-1571091718767-18b5b8e90d8e") no-repeat center center/cover;
+}
+
+body.dark .theme-btn {
+  background: rgba(50, 50, 50, 0.85);
+  color: #fff;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media screen and (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .order-btn {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}
+/* Reset & Basic Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 20px 20px 20px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  color: #ff2e2e;
+}
+
+/* Featured Pizzas Container */
+.pizza-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+/* Pizza Card */
+.pizza-card {
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.pizza-card:hover {
+  transform: translateY(-5px);
+}
+
+.pizza-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.pizza-card h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.pizza-card p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.add-btn {
+  padding: 8px 18px;
+  background: #ff2e2e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #d92020;
+}
+
+/* Theme Toggle Button */
+.theme-btn {
+  padding: 8px 14px;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.85);
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark {
+  background-color: #121212;
+  color: #fff;
+}
+
+body.dark .pizza-card {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+body.dark .pizza-card p {
+  color: #ddd;
+}
+
+body.dark .add-btn {
+  background-color: #ff2e2e;
+  color: #fff;
+}
+
+body.dark .add-btn:hover {
+  background-color: #d92020;
+}
+
+body.dark .theme-btn {
+  background: rgba(50,50,50,0.85);
+  color: #fff;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media screen and (max-width: 768px) {
+  .pizza-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+/* Reset & Basic Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 20px 20px 20px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  color: #ff2e2e;
+}
+
+/* Offers Container */
+.offers-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+/* Offer Card */
+.offer-card {
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  padding: 25px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+}
+
+.offer-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #ff2e2e;
+}
+
+.offer-card p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.offer-btn {
+  padding: 8px 20px;
+  background: #ff2e2e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.offer-btn:hover {
+  background: #d92020;
+}
+
+/* Theme Toggle Button */
+.theme-btn {
+  padding: 8px 14px;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.85);
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark {
+  background-color: #121212;
+  color: #fff;
+}
+
+body.dark .offer-card {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+body.dark .offer-card p {
+  color: #ddd;
+}
+
+body.dark .offer-btn {
+  background-color: #ff2e2e;
+  color: #fff;
+}
+
+body.dark .offer-btn:hover {
+  background-color: #d92020;
+}
+
+body.dark .theme-btn {
+  background: rgba(50,50,50,0.85);
+  color: #fff;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media screen and (max-width: 768px) {
+  .offers-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+/* Reset & Basic Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 20px 20px 20px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  color: #ff2e2e;
+}
+
+/* About Content */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 20px auto 60px auto;
+  padding: 0 20px;
+}
+
+.about-content img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.about-text {
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Theme Toggle Button */
+.theme-btn {
+  padding: 8px 14px;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.85);
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark {
+  background-color: #121212;
+  color: #fff;
+}
+
+body.dark .about-content img {
+  /* Optional: slightly darken image in dark mode */
+  filter: brightness(0.9);
+}
+
+body.dark .about-text {
+  color: #ddd;
+}
+
+body.dark .theme-btn {
+  background: rgba(50,50,50,0.85);
+  color: #fff;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media screen and (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content img {
+    width: 80%;
+  }
+
+  .about-text {
+    font-size: 16px;
+  }
+}
+/* Reset & Basic Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 20px 20px 20px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  color: #ff2e2e;
+}
+
+/* Contact Info */
+.contact-info {
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+/* Social Links */
+.socials a {
+  text-decoration: none;
+  margin: 0 10px;
+  color: #ff2e2e;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #d92020;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Theme Toggle Button */
+.theme-btn {
+  padding: 8px 14px;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.85);
+}
+
+/* ---------- DARK MODE ---------- */
+body.dark {
+  background-color: #121212;
+  color: #fff;
+}
+
+body.dark .contact-info {
+  color: #ddd;
+}
+
+body.dark .socials a {
+  color: #ff6b6b;
+}
+
+body.dark .socials a:hover {
+  color: #ff2e2e;
+}
+
+body.dark .footer {
+  background-color: #111;
+  color: #fff;
+}
+
+body.dark footer {
+  background-color: #111;
+  color: #fff;
+}
+
+body.dark .theme-btn {
+  background: rgba(50,50,50,0.85);
+  color: #fff;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media screen and (max-width: 768px) {
+  .socials a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+  .section-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+
+/* ---------------- RESPONSIVE ---------------- */
+@media screen and (max-width: 768px) {
+  nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: #ff2e2e;
+  }
+
+  .nav-links.show {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #f8f8f8;
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  body.dark .nav-links.show {
+    background-color: #222;
+  }
+}
